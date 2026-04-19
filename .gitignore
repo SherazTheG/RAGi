@@ -1,0 +1,28 @@
+# Secrets
+.env
+!.env.example
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Vector Database (large binary files)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data files and large binary documents
+data/
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

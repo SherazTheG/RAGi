@@ -1,0 +1,42 @@
+# RAGi — Local RAG Project Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core LlamaIndex ──────────────────────────────────────────
+llama-index-core
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+llama-index-vector-stores-chroma
+llama-index-readers-web
+
+# ── Vector Database ──────────────────────────────────────────
+chromadb
+
+# ── Frontend ─────────────────────────────────────────────────
+streamlit
+
+# ── Advanced RAG ─────────────────────────────────────────────
+llama-index-retrievers-bm25
+langgraph                # Framework for agentic state-machines
+
+# ── Document Loaders ─────────────────────────────────────────
+pypdf                   # PDF text extraction (critical for LlamaIndex)
+llama-index-readers-file # Standard file readers for LlamaIndex
+docx2txt                # Word doc extraction
+python-docx
+# llama-parse           # Optional: advanced PDF parsing (cloud)
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv
+
+# ── Optional: GPU check ───────────────────────────────────────
+# torch  # Uncomment if running check_setup.py (large download)
+
+# ── YouTube: caption-based (fast, needs captions) ────────────
+youtube-transcript-api
+
+# ── YouTube: local GPU transcription (no captions needed) ────
+faster-whisper          # Whisper on CUDA — 4x faster than openai-whisper
+yt-dlp                  # YouTube audio downloader (also supports 1000+ sites)
+
+# ── Optional: Advanced PDF parsing ───────────────────────────
+# llama-parse  # Requires LLAMA_CLOUD_API_KEY in .env
